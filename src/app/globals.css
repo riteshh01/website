@@ -89,22 +89,7 @@ body {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.bg-green-grid {
-  background-color: var(--background);
-  background-image:
-    linear-gradient(color-mix(in srgb, var(--foreground) 7%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--foreground) 7%, transparent) 1px, transparent 1px);
-  background-size: 40px 40px;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
 
-.dark .bg-green-grid {
-  background-color: oklch(0.14 0.015 160);
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
-  background-size: 40px 40px;
-}
 
 .glass-header {
   background: color-mix(in srgb, var(--card) 55%, transparent);

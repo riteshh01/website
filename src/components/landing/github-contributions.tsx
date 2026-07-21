@@ -15,10 +15,10 @@ const WEEK_STEP = CELL + GAP;
 
 const levelColors = [
   "bg-foreground/[0.06] dark:bg-foreground/[0.08]",
-  "bg-yellow-200 dark:bg-yellow-900",
-  "bg-yellow-300 dark:bg-yellow-700",
-  "bg-yellow-400 dark:bg-yellow-600",
-  "bg-yellow-500 dark:bg-yellow-500",
+  "bg-[#FEF9C3] dark:bg-[#4A3500]",
+  "bg-[#FDE68A] dark:bg-[#7A5800]",
+  "bg-[#FACC15] dark:bg-[#A67C00]",
+  "bg-[#EAB308] dark:bg-[#EAB308]",
 ];
 
 function getMonthLabels(weeks: ContributionDay[][]) {

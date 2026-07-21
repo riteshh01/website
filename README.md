@@ -14,8 +14,7 @@ Personal portfolio for an AI engineer and full-stack developer. Built with Next.
 - **About** — narrative story page with highlighted text and connect links
 - **Projects** — card grid with cover images, GitHub + live demo links, tech stack icons
 - **Achievements** — SIH 2024 & 2025 with photo galleries
-- **Blog** — MDX posts with custom covers
-- **Books & Favourites** — curated lists with hover cards
+- **Achievements & Projects** — detailed pages with MDX support
 - **Resume** — embedded PDF viewer with download link
 - **Command palette** — search any page with `⌘K` / `Ctrl+K`
 - **Theme toggle** — light / dark mode
@@ -91,8 +90,6 @@ My_portfolio/
 | Blog | `/blog` |
 | Resume | `/resume` |
 | Achievements | `/achievements` |
-| Books | `/books` |
-| Favourites | `/favourites` |
 
 ---
 
@@ -107,8 +104,7 @@ Most updates happen in **`src/config/`** — no component changes needed.
 | `achievements.ts` | Hackathon wins, cover image, photo gallery |
 | `experience.ts` | Work history & internships |
 | `about.ts` | About page story, traits, connect links |
-| `navigation.ts` | Navbar & command menu links |
-| `books.ts` / `favourites.ts` | Books, movies, series |
+| `achievements.ts` | List of awards and milestones |
 | `resume.ts` | Google Drive PDF links |
 | `tech-stack.ts` | Home page tech icons |
 

@@ -11,8 +11,6 @@ const staticRoutes: MetadataRoute.Sitemap = [
   { url: `${siteConfig.url}/blog`, changeFrequency: "weekly", priority: 0.8 },
   { url: `${siteConfig.url}/resume`, changeFrequency: "monthly", priority: 0.8 },
   { url: `${siteConfig.url}/achievements`, changeFrequency: "monthly", priority: 0.7 },
-  { url: `${siteConfig.url}/books`, changeFrequency: "monthly", priority: 0.6 },
-  { url: `${siteConfig.url}/favourites`, changeFrequency: "monthly", priority: 0.6 },
 ];
 
 function parseDate(value: string | undefined): Date | undefined {

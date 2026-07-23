@@ -28,6 +28,8 @@ export function ProfileAvatar({ className }: { className?: string }) {
         className="absolute inset-0 size-full rounded-full object-cover opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         priority
       />
+      {/* Color filter overlay */}
+      <div className="pointer-events-none absolute inset-0 bg-yellow-300/20 mix-blend-multiply dark:bg-foreground/20 dark:mix-blend-overlay" />
     </div>
   );
 }

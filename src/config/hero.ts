@@ -2,8 +2,8 @@ export const heroConfig = {
   name: "Ritesh Patel",
   email: "riteshapplication@gmail.com",
   bio: "AI engineer and full-stack developer building RAG systems, LLM apps, and real-world products.",
-  avatar: "/assets/avatar.png",
-  avatarSmile: "/assets/avatar-smile.png",
+  avatar: "/assets/ascii-art (1).png",
+  avatarSmile: "/assets/ascii-art.png",
   timezone: "Asia/Kolkata",
   location: "Indore, India",
 };

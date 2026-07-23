@@ -4,6 +4,7 @@ import { ExperienceSection } from "@/components/landing/experience-section";
 import { AchievementsSection } from "@/components/landing/achievements-section";
 import { FeaturedProjects } from "@/components/landing/featured-projects";
 import { GitHubContributions } from "@/components/landing/github-contributions";
+import { LeetCodeStats } from "@/components/landing/leetcode-stats";
 import { QuoteVisitorCard } from "@/components/landing/quote-visitor-card";
 import { siteConfig } from "@/config/meta";
 import { createPageMetadata } from "@/lib/metadata";
@@ -26,6 +27,7 @@ export default function HomePage() {
       <AchievementsSection limit={3} showAllLink />
       <FeaturedProjects limit={2} />
       <GitHubContributions />
+      <LeetCodeStats username="riteshh_0" />
       <QuoteVisitorCard quote={quote} />
     </div>
   );

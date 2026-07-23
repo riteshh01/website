@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Copy, Check, SealCheck } from "@phosphor-icons/react";
 import { useState } from "react";
@@ -14,7 +15,6 @@ import {
 import { ProfileAvatar } from "@/components/profile-avatar";
 import { Container } from "@/components/container";
 import { RotatingTitle } from "@/components/landing/rotating-title";
-import { SpotifyLastPlayed } from "@/components/landing/spotify-last-played";
 import { TimezoneWidget } from "@/components/landing/timezone-widget";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { heroConfig, socialLinks } from "@/config/hero";
@@ -102,7 +102,7 @@ export function Hero() {
         </div>
 
         <div className="flex flex-wrap items-stretch justify-between gap-5 pt-1">
-          <SpotifyLastPlayed />
+          <Image src="/code.gif" alt="coding animation" width={320} height={80} className="w-full max-w-xs rounded-xl shadow-sm object-cover" unoptimized />
           <TimezoneWidget />
         </div>
       </div>

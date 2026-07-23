@@ -7,6 +7,7 @@ import { GitHubContributions } from "@/components/landing/github-contributions";
 import { QuoteVisitorCard } from "@/components/landing/quote-visitor-card";
 import { siteConfig } from "@/config/meta";
 import { createPageMetadata } from "@/lib/metadata";
+import { getRandomQuote } from "@/config/quote";
 
 export const metadata = createPageMetadata({
   title: siteConfig.title,
@@ -15,6 +16,8 @@ export const metadata = createPageMetadata({
 });
 
 export default function HomePage() {
+  const quote = getRandomQuote();
+
   return (
     <div className="space-y-16 pb-20 pt-14">
       <Hero />
@@ -23,7 +26,7 @@ export default function HomePage() {
       <AchievementsSection limit={3} showAllLink />
       <FeaturedProjects limit={2} />
       <GitHubContributions />
-      <QuoteVisitorCard />
+      <QuoteVisitorCard quote={quote} />
     </div>
   );
 }

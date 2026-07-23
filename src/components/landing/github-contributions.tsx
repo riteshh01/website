@@ -15,10 +15,10 @@ const WEEK_STEP = CELL + GAP;
 
 const levelColors = [
   "bg-foreground/[0.06] dark:bg-foreground/[0.08]",
-  "bg-[#FEF9C3] dark:bg-[#4A3500]",
-  "bg-[#FDE68A] dark:bg-[#7A5800]",
-  "bg-[#FACC15] dark:bg-[#A67C00]",
-  "bg-[#EAB308] dark:bg-[#EAB308]",
+  "bg-[#ffdb4d] dark:bg-[#3f2c00]",
+  "bg-[#ffcc00] dark:bg-[#7a5400]",
+  "bg-[#f59e0b] dark:bg-[#b8860b]",
+  "bg-[#d97706] dark:bg-[#ffd700]",
 ];
 
 function getMonthLabels(weeks: ContributionDay[][]) {
@@ -68,7 +68,7 @@ export async function GitHubContributions() {
     <Container>
       <SectionHeading title="GitHub Activity" uppercase />
       <div className="animate-in-up-on-view">
-        <div className="overflow-x-auto pb-1">
+        <div className="overflow-x-auto pb-1 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
           <div style={{ minWidth: `${gridWidth}px` }}>
             <div className="relative mb-3 h-4 text-[11px] font-medium tracking-wider text-secondary">
               {monthLabels.map(({ month, weekIndex }) => (

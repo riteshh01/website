@@ -172,7 +172,7 @@ npm run build
 npm start
 ```
 
-Set environment variables in `.env.local` if you add external API keys (Spotify, etc.).
+Set environment variables in `.env.local` if you add external API keys.
 
 ---
 

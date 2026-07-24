@@ -23,7 +23,7 @@ export interface Quote {
     | "growth";
 }
 
-export const quotes: quote[] = [
+export const quotes: Quote[] = [
   // ---------- DISCIPLINE ----------
   { text: "Discipline is the bridge between goals and accomplishment.", author: "Jim Rohn", category: "discipline" },
   { text: "We must all suffer one of two things: the pain of discipline or the pain of regret.", author: "Jim Rohn", category: "discipline" },

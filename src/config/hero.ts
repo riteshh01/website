@@ -5,7 +5,7 @@ export const heroConfig = {
   avatar: "/assets/ascii-art (1).png",
   avatarSmile: "/assets/ascii-art.png",
   timezone: "Asia/Kolkata",
-  location: "Indore, India",
+  location: "Lucknow, U.P, India",
 };
 
 export const socialLinks = [

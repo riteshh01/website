@@ -23,7 +23,7 @@ export async function generateMetadata({
     title: pageTitle(achievement.organization),
     description: `${achievement.title} at ${achievement.organization}. ${achievement.periodLong}.`,
     path: `/achievements/${achievement.slug}`,
-    image: achievement.image,
+    Image: achievement.image,
   });
 }
 

@@ -24,7 +24,7 @@ export async function generateMetadata({
     title: pageTitle(post.title),
     description: post.description,
     path: `/blog/${post.slug}`,
-    image: post.cover,
+    Image: post.cover,
     type: "article",
   });
 }

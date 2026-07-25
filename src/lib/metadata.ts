@@ -5,9 +5,9 @@ type PageMetadataOptions = {
   title: string;
   description: string;
   path: string;
-  image?: string;
-  imageWidth?: number;
-  imageHeight?: number;
+  Image?: string;
+  ImageWidth?: number;
+  ImageHeight?: number;
   type?: "website" | "article";
 };
 
@@ -15,13 +15,13 @@ export function createPageMetadata({
   title,
   description,
   path,
-  image = siteConfig.Image,
-  imageWidth = siteConfig.ImageWidth,
-  imageHeight = siteConfig.ImageHeight,
+  Image = siteConfig.Image,
+  ImageWidth = siteConfig.ImageWidth,
+  ImageHeight = siteConfig.ImageHeight,
   type = "website",
 }: PageMetadataOptions): Metadata {
   const url = `${siteConfig.url}${path}`;
-  const imageUrl = image.startsWith("http") ? image : `${siteConfig.url}${image}`;
+  const imageUrl = Image.startsWith("http") ? Image : `${siteConfig.url}${Image}`;
   const imageType = imageUrl.endsWith(".png")
     ? "image/png"
     : imageUrl.endsWith(".webp")
@@ -44,8 +44,8 @@ export function createPageMetadata({
       images: [
         {
           url: imageUrl,
-          width: imageWidth,
-          height: imageHeight,
+          width: ImageWidth,
+          height: ImageHeight,
           alt: `${siteConfig.name} — ${title}`,
           type: imageType,
         },

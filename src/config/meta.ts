@@ -6,7 +6,7 @@ export const siteConfig = {
   url: "https://www.ritesh.gitwit.in",
   githubUsername: "riteshh01",
   twitterHandle: "@_riteshh",
-  ogImage: "/assets/og-image.jpg",
+  ogImage: "/assets/front_pfp.jpg",
   ogImageWidth: 1024,
   ogImageHeight: 668,
   copyright: "All rights reserved.",

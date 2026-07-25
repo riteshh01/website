@@ -15,9 +15,9 @@ export function createPageMetadata({
   title,
   description,
   path,
-  image = siteConfig.ogImage,
-  imageWidth = siteConfig.ogImageWidth,
-  imageHeight = siteConfig.ogImageHeight,
+  image = siteConfig.Image,
+  imageWidth = siteConfig.ImageWidth,
+  imageHeight = siteConfig.ImageHeight,
   type = "website",
 }: PageMetadataOptions): Metadata {
   const url = `${siteConfig.url}${path}`;

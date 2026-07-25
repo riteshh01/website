@@ -71,12 +71,12 @@ export const aboutConfig = {
     },
     {
       name: "X",
-      href: "https://x.com/imdevPU23",
+      href: "https://x.com/_riteshh",
       icon: "x" as const,
     },
     {
       name: "GitHub",
-      href: "https://github.com/GitHpriyanshu23",
+      href: "https://github.com/riteshh01",
       icon: "github" as const,
     },
   ],

@@ -11,17 +11,17 @@ export const heroConfig = {
 export const socialLinks = [
   {
     name: "X",
-    href: "https://x.com/imdevPU23",
+    href: "https://x.com/_riteshh",
     icon: "x" as const,
   },
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/priyanshu-urmaliya-1183b425a/",
+    href: "https://www.linkedin.com/in/ritesh-patel-profile/",
     icon: "linkedin" as const,
   },
   {
     name: "GitHub",
-    href: "https://github.com/GitHpriyanshu23",
+    href: "https://github.com/riteshh01",
     icon: "github" as const,
   },
   {

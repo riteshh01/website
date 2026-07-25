@@ -2,9 +2,9 @@
 
 Personal portfolio for an AI engineer and full-stack developer. Built with Next.js 15, TypeScript, Tailwind CSS v4, and MDX — clean layout, fast pages, and content you can edit without touching UI code.
 
-![Portfolio preview](./public/assets/readme-preview.png)
+![Portfolio preview](./public/assets/front_pfp.jpg)
 
-**Live:** [priyanshuurmaliya.dev](https://priyanshuurmaliya.dev) · **GitHub:** [@GitHpriyanshu23](https://github.com/GitHpriyanshu23)
+**Live:** [ritesh.gitwit.in](https://ritesh.gitwit.in) · **GitHub:** [@riteshh01](https://github.com/riteshh01)
 
 ---
 
@@ -41,7 +41,7 @@ Personal portfolio for an AI engineer and full-stack developer. Built with Next.
 **Requirements:** Node.js 18+
 
 ```bash
-git clone https://github.com/GitHpriyanshu23/My_portfolio.git
+git clone https://github.com/riteshh01/website.git
 cd My_portfolio
 npm install
 npm run dev

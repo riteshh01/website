@@ -1,68 +1,86 @@
 import { heroConfig } from "@/config/hero";
 
 export const aboutConfig = {
-  headline: ["From curious experiments", "to building with AI."],
+  headline: ["Curiosity shaped", "my engineering journey."],
+
   intro:
-    "I'm Ritesh Patel — an **AI engineer** and **full-stack developer** who enjoys turning messy ideas into working products. I care about the details: clean APIs, useful interfaces, and systems that actually **ship**.",
+    "I'm Ritesh Patel — a **software engineer** passionate about **Backend Engineering**, **System Designs**, and solving real-world problems. I enjoy building products from scratch, exploring new technologies, and continuously improving both my technical skills and the way I think.",
+
   quote:
-    "I believe the best builders learn in public, ship early, and refine until the product feels obvious to use.",
-  traits: ["Curious", "Builder", "Focused", "Persistent"] as const,
+    "For me, software engineering isn't about writing code—it's about staying curious, solving meaningful problems, and never stopping the learning process.",
+
+  traits: ["Curious", "Builder", "Learner", "Persistent"] as const,
+
   traitStyles: {
     Curious:
       "border-sky-200 bg-sky-50 text-sky-700 dark:border-sky-800/80 dark:bg-sky-950/40 dark:text-sky-300",
     Builder:
       "border-emerald-200 bg-emerald-50 text-emerald-700 dark:border-emerald-800/80 dark:bg-emerald-950/40 dark:text-emerald-300",
-    Focused:
+    Learner:
       "border-amber-200 bg-amber-50 text-amber-700 dark:border-amber-800/80 dark:bg-amber-950/40 dark:text-amber-300",
     Persistent:
       "border-violet-200 bg-violet-50 text-violet-700 dark:border-violet-800/80 dark:bg-violet-950/40 dark:text-violet-300",
   },
+
   meta: [
     { label: "Location", value: heroConfig.location },
     { label: "Status", value: "Open to opportunities" },
-    { label: "Focus", value: "AI · RAG · Full-stack" },
+    { label: "Focus", value: "AI · Full-stack · Problem Solving" },
   ],
+
   story: {
-    title: "How it started",
+    title: "My Journey",
+
     paragraphs: [
-      "It started in school with a simple question: how does software actually work? I was fascinated by how a few lines of code could become something people use every day. That **curiosity** pushed me toward engineering — and eventually toward **AI**.",
-      "College became a mix of coursework, **hackathons**, and late-night builds. I failed plenty along the way — exams, competitions, and projects that never made it past version one. But each attempt taught me something about **scope**, **teamwork**, and staying calm when things break.",
-      "Hackathons changed the pace. **Smart India Hackathon** pushed me to ship under pressure with a team, communicate clearly, and demo something real — not just a slide deck. That experience shaped how I build today: fast iterations, tight feedback loops, and focus on what **users** actually need.",
-      "Now I spend most of my time at the intersection of **AI and product** — RAG systems, LLM workflows, and full-stack apps that connect models to real interfaces. I'm still figuring things out, but I'm doing it by **building**.",
+      "My journey into software engineering began in **2022** when I started pursuing a **Bachelor of Computer Applications (BCA)** at **Babu Banarasi Das University**. Before college, I barely knew anything about computer science—the last time I had formally studied computers was back in **8th grade**. I wasn't choosing computers because I already knew programming. I choose it because I believed it was a field driven by **curiosity**, creativity, and problem-solving rather than repetitive work.",
+
+      "That belief turned out to be true. Throughout my three years of BCA, I learned the fundamentals from the ground up—starting with **HTML, CSS, and JavaScript**, eventually moving into the **MERN stack** with React, Node.js, Express.js, and MongoDB. Every new technology felt like another puzzle to solve, and with every project I became more certain that software engineering was the career I genuinely wanted to pursue.",
+
+      "Alongside web development, I invested a lot of time in **Data Structures and Algorithms** to strengthen my problem-solving skills. I regularly solved problems on **LeetCode** and **Codeforces**, not just to prepare for interviews but to train myself to think more logically and approach complex problems with confidence. Those experiences taught me persistence far more than any classroom lecture could.",
+
+      "As graduation approached, I wanted to continue learning while gaining real industry experience. Instead of pursuing a traditional full-time master's degree, I enrolled in an **online MCA at Chandigarh University** so I could work alongside my studies. Soon after, I joined a company as a **Web Developer**, where I experienced how real products are built, collaborated with teams, worked with production codebases, and learned practices that can't be taught through tutorials alone.",
+
+      "Today, my interests have expanded beyond traditional web development into **Artificial Intelligence**, **System Design**, **Handling Millions of Users**, and modern developer tools. I still enjoy building full-stack applications, but I'm increasingly fascinated by how AI can solve practical problems and improve user experiences. My journey is still at the beginning, and I'm excited to keep learning, building, and exploring wherever technology leads next.",
     ],
   },
+
   principles: {
-    title: "How I work",
+    title: "How I Work",
+
     items: [
       {
-        title: "Stay curious",
+        title: "Stay Curious",
         description:
-          "AI moves fast. I learn by building, reading, and talking to people a few steps ahead of me.",
+          "Curiosity has been the driving force behind every skill I've learned. Every new technology starts with asking 'How does this work?'",
       },
       {
-        title: "Ship, then refine",
+        title: "Learn by Building",
         description:
-          "A working prototype beats a perfect plan. I prefer real feedback over endless polishing.",
+          "I understand concepts best by creating projects, experimenting, making mistakes, and improving through iteration.",
       },
       {
-        title: "Sweat the details",
+        title: "Never Stop Improving",
         description:
-          "Loading states, edge cases, and clear UX matter as much as the model or API behind them.",
+          "Whether it's solving DSA problems, reading documentation, or exploring AI, I believe consistent progress compounds over time.",
       },
       {
-        title: "Build for humans",
+        title: "Build Things That Matter",
         description:
-          "Technology is a means to an end. If it doesn't solve a real problem, it doesn't count.",
+          "Good software isn't just technically impressive—it should solve real problems and create value for the people using it.",
       },
     ],
   },
+
   beyond: {
-    title: "Beyond the code",
+    title: "Beyond Engineering",
+
     paragraphs: [
-      "Outside of work, you'll find me writing on Medium, exploring new tools, or chasing the next **hackathon** idea. I like **learning in public** and sharing what actually worked — and what didn't.",
-      "I'm drawn to builders who combine **technical depth** with **clarity**. That's the kind of engineer I want to become.",
+      "Outside of work, I enjoy solving competitive programming problems, reading about emerging AI technologies, writing technical articles, and exploring new developer tools. I'm always looking for opportunities to learn something that pushes my understanding a little further.",
+
+      "I believe the best engineers never stop being students. That's the mindset I try to carry every day—stay curious, keep building, and keep learning.",
     ],
   },
+
   connectLinks: [
     {
       name: "Email",

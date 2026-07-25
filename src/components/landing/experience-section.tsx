@@ -2,6 +2,7 @@
 
 import { CaretRight } from "@phosphor-icons/react";
 import Link from "next/link";
+import Image from "next/image";
 import { Container } from "@/components/container";
 import { SectionHeading } from "@/components/section-heading";
 import {
@@ -22,6 +23,11 @@ function ExperienceCard({ job, delay }: { job: ExperienceItem; delay: number }) 
     >
       <Collapsible>
         <div className="group/card flex flex-row flex-nowrap items-start justify-between gap-4">
+          {job.logo && (
+            <div className="mt-1 shrink-0 overflow-hidden rounded-md border border-border bg-card">
+              <Image src={job.logo} alt={`${job.company} Logo`} width={48} height={48} className="object-cover" />
+            </div>
+          )}
           <div className="flex min-w-0 flex-1 flex-col">
             <div className="flex flex-wrap items-center gap-2">
               <h3 className="text-xl font-bold sm:text-2xl">{job.company}</h3>
@@ -43,7 +49,14 @@ function ExperienceCard({ job, delay }: { job: ExperienceItem; delay: number }) 
                 </CollapsibleTrigger>
               )}
             </div>
-            <p className="mt-1 text-base text-secondary">{job.role}</p>
+            <div className="mt-1 flex flex-wrap items-center gap-2">
+              <p className="text-base text-secondary">{job.role}</p>
+              {job.tag && (
+                <span className="rounded-md bg-muted px-2 py-0.5 text-[10px] uppercase tracking-wider text-secondary">
+                  {job.tag}
+                </span>
+              )}
+            </div>
           </div>
           <div className="flex min-w-[96px] shrink-0 flex-col text-right text-sm text-secondary md:min-w-[150px]">
             <p className="md:hidden">{job.periodShort}</p>
@@ -56,6 +69,13 @@ function ExperienceCard({ job, delay }: { job: ExperienceItem; delay: number }) 
           {job.details?.map((detail) => (
             <p key={detail}>• {detail}</p>
           ))}
+          {job.certificateLink && (
+            <div className="pt-1">
+              <a href={job.certificateLink} target="_blank" rel="noopener noreferrer" className="inline-block text-sm text-primary transition-colors hover:underline">
+                View Certificate →
+              </a>
+            </div>
+          )}
           {job.tech && (
             <div className="flex flex-wrap gap-2 pt-1">
               {job.tech.map((item) => (

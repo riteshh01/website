@@ -1,6 +1,7 @@
 import { Hero } from "@/components/landing/hero";
 import { TechStackSection } from "@/components/landing/tech-stack-section";
 import { ExperienceSection } from "@/components/landing/experience-section";
+import { EducationSection } from "@/components/landing/education-section";
 import { AchievementsSection } from "@/components/landing/achievements-section";
 import { FeaturedProjects } from "@/components/landing/featured-projects";
 import { GitHubContributions } from "@/components/landing/github-contributions";
@@ -24,6 +25,7 @@ export default function HomePage() {
       <Hero />
       <TechStackSection />
       <ExperienceSection limit={3} showAllLink />
+      <EducationSection limit={3} />
       <AchievementsSection limit={3} showAllLink />
       <FeaturedProjects limit={2} />
       <GitHubContributions />

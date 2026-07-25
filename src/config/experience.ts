@@ -8,20 +8,40 @@ export type ExperienceItem = {
   working?: boolean;
   details?: string[];
   tech?: string[];
+  logo?: string;
+  tag?: string;
+  certificateLink?: string;
 };
 
 export const experience: ExperienceItem[] = [
   {
-    company: "Valency Energy",
-    role: "AI/ML Intern",
-    periodShort: "Jun 25 – Aug 25",
-    periodLong: "June 2025 – August 2025",
-    locationShort: "Remote, IN",
-    locationLong: "Remote, India ",
+    company: "Easylauncher",
+    role: "Web Developer",
+    periodShort: "Feb 26 – Present",
+    periodLong: "Feb 2026 - Present",
+    locationShort: "Onsite",
+    locationLong: "Onsite",
+    working: true,
     details: [
-      "Developed and optimized machine learning models for renewable energy demand forecasting using Python with real-time IoT data.",
-      "Built automated data pipelines and performed feature engineering to enhance analytics accuracy and system performance.",
+      "Working on a video streaming platform, building and optimizing scalable features using Ruby on Rails and PostgreSQL.",
     ],
-    tech: ["Python", "Machine Learning", "IoT", "Data Pipelines", "Feature Engineering"],
+    tech: ["Ruby on Rails", "PostgreSQL"],
+    logo: "/assets/easylauncher_logo.jpg",
+    tag: "Full Time",
+  },
+  {
+    company: "SoftPro",
+    role: "Full Stack Developer",
+    periodShort: "Feb 25 – May 25",
+    periodLong: "Feb 2025 - May 2025",
+    locationShort: "Onsite",
+    locationLong: "Onsite",
+    details: [
+      "Worked on the Projects of MERN Stack"
+    ],
+    tech: ["MongoDB", "Express", "React", "Node.js"],
+    logo: "/assets/spi_logo.jpg",
+    tag: "Full-Time",
+    certificateLink: "/pdff.pdf",
   },
 ];

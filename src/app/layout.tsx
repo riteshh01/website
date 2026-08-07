@@ -24,8 +24,8 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   icons: {
-    icon: "/assets/ascii-art (1).png",
-    apple: "/assets/ascii-art (1).png",
+    icon: "/assets/fav_icon.png",
+    apple: "/assets/fav_icon.png",
   },
 };
 

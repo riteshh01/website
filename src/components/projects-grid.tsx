@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { GithubLogo, Globe } from "@phosphor-icons/react/dist/ssr";
@@ -8,6 +11,9 @@ import { getTechIcon } from "@/lib/tech-icons";
 import { cn } from "@/lib/utils";
 
 export function ProjectCard({ project, index = 0 }: { project: Project; index?: number }) {
+  const [imgError, setImgError] = useState(false);
+  const showCover = project.cover && !imgError;
+
   return (
     <article
       className="animate-in-up-on-view group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm"
@@ -16,16 +22,17 @@ export function ProjectCard({ project, index = 0 }: { project: Project; index?: 
       <div
         className={cn(
           "relative mx-4 mt-4 flex aspect-[16/10] items-center justify-center overflow-hidden rounded-xl bg-muted sm:aspect-[2/1]",
-          !project.cover && ["bg-linear-to-br", project.gradient],
+          !showCover && ["bg-linear-to-br", project.gradient],
         )}
       >
-        {project.cover ? (
+        {showCover ? (
           <Image
-            src={project.cover}
+            src={project.cover!}
             alt={`${project.title} cover`}
             fill
             sizes="(max-width: 640px) 100vw, 400px"
             className="object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
+            onError={() => setImgError(true)}
           />
         ) : (
           <>

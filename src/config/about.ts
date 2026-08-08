@@ -25,7 +25,7 @@ export const aboutConfig = {
   meta: [
     { label: "Location", value: heroConfig.location },
     { label: "Status", value: "Open to opportunities" },
-    { label: "Focus", value: "AI · Full-stack · Problem Solving" },
+    { label: "Focus", value: "Backend Engineer · Full-Stack · Problem Solving" },
   ],
 
   story: {

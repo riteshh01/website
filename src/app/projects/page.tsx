@@ -6,7 +6,7 @@ import { createPageMetadata, pageTitle } from "@/lib/metadata";
 export const metadata = createPageMetadata({
   title: pageTitle("Projects"),
   description:
-    "AI systems, RAG pipelines, and full-stack products built by Ritesh Patel",
+    "Projects built by Ritesh Patel",
   path: "/projects",
 });
 
@@ -16,7 +16,7 @@ export default function ProjectsPage() {
       <Container>
         <h1 className="text-3xl font-bold tracking-tight">Projects</h1>
         <p className="mt-3 text-secondary">
-          AI systems, RAG pipelines, and full-stack products I&apos;ve built along the way.
+          Full Stack Projects I&apos;ve built along the way.
         </p>
       </Container>
       <ProjectsGrid items={projects} showHeading={false} />

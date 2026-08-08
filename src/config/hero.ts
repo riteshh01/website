@@ -1,11 +1,11 @@
 export const heroConfig = {
   name: "Ritesh Patel",
   email: "riteshapplication@gmail.com",
-  bio: "AI engineer and full-stack developer building RAG systems, LLM apps, and real-world products.",
+  bio: "Web Developer and Backend Engineer who loves to solve problem.",
   avatar: "/assets/ascii-art (1).png",
   avatarSmile: "/assets/ascii-art.png",
   timezone: "Asia/Kolkata",
-  location: "Lucknow, U.P, India",
+  location: "Delhi, India",
 };
 
 export const socialLinks = [

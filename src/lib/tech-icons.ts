@@ -9,11 +9,21 @@ export const techIconMap: Record<string, string> = {
   "Tailwind CSS": "tailwindcss",
   FastAPI: "fastapi",
   "Node.js": "nodedotjs",
+  "node.js": "nodedotjs",
+  Node: "nodedotjs",
+  Express: "express",
+  "Express.js": "express",
+  "express.js": "express",
   Git: "git",
+  git: "git",
   GitHub: "github",
   Docker: "docker",
   PostgreSQL: "postgresql",
   MongoDB: "mongodb",
+  Graph: "graphql",
+  GraphQL: "graphql",
+  "Graph Algorithms": "grapheneos",
+  Leaflet: "leaflet",
   FAISS: "meta",
   Vercel: "vercel",
   Postman: "postman",
@@ -25,8 +35,20 @@ export const techIconMap: Record<string, string> = {
   MobileNetV2: "tensorflow",
   "Google Generative AI": "google",
   "GitHub API": "github",
+  Stripe: "stripe",
 };
 
+// Create a normalized lowercase map for flexible lookup
+const lowerTechIconMap: Record<string, string> = Object.entries(techIconMap).reduce(
+  (acc, [key, value]) => {
+    acc[key.toLowerCase()] = value;
+    return acc;
+  },
+  {} as Record<string, string>
+);
+
 export function getTechIcon(tech: string) {
-  return techIconMap[tech] ?? null;
+  if (!tech) return null;
+  return techIconMap[tech] ?? lowerTechIconMap[tech.trim().toLowerCase()] ?? null;
 }
+
